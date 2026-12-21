@@ -1,0 +1,61 @@
+Mobile
+=======
+Step 1
+Splash screen with a message "Recanter Media"
+
+Step 2
+By default show login for Subscriber
+Login as Katakhar or Subscriber
+No social logins & otp
+mobile === username
+
+Sign up page
+===
+-name
+-gender
+-Mobile
+-password
+-confirm pass
+
+Login up page
+===
+forget pass only UI
+
+Setting page under (profile section)
+- option to update,
+	- picture
+	- address
+	- dob
+
+Web
+========
+Step 1
+Admin
+=========
+For now create Admin creds via API's only
+
+Manager Onboarding
+=========
+-name
+-email
+-gender
+-Mobile
+-password
+-confirm pass
+
+List of Managers (nested datatable with fields)
+-photo with name
+-email-id 
+-mobile
+-assigned Katakars ( show there names as tooltip )
+-status ( active / inactive )
+
+No detail page of manager
+
+Login page for manager
+===
+mobile & password
+By default show info for Manager
+
+
+keycloak + dev

@@ -1,0 +1,66 @@
+infisical
+https://giscus.app/
+https://canny.io/
+https://instatus.com/
+https://getkoala.com/
+https://koala.instatus.com/
+planninpoker.com
+https://edgestore.dev/
+https://heroicons.com/
+https://dndkit.com/
+https://www.toptal.com/designers/htmlarrows/symbols/
+https://boxyhq.com/
+https://statoscope.tech/
+https://www.stigg.io/
+https://medium.com/design-microservices-architecture-with-patterns
+mattermost
+https://feedback.clickup.com/
+https://badgen.net/
+https://mintlify.com/docs/quickstart
+https://www.permify.co/
+https://www.aspecto.io/blog/getting-started-with-opentelemetry-node/
+https://www.radix-ui.com/
+
+Generate API types from swagger
+https://orval.dev/
+https://www.bugpilot.io/guides/en/generating-integrating-openapi-services-react-app-9aa5
+https://profy.dev/article/react-openapi-typescript
+
+For nest app
+https://blog.logrocket.com/generating-integrating-openapi-services-react/
+
+CSS Utils
+https://cssf1.com/
+
+
+React hooks
+https://usehooks-ts.com/
+https://usehooks.com/
+
+Backend as service
+https://www.convex.dev/
+https://amplication.com/
+
+https://novu.co/
+
+https://macharchitecture.com/
+https://roadmap.sh/roadmaps
+
+Code Ref
+https://github.com/morey-tech/ for ardo
+https://github.com/gravity-ui
+https://github.com/airbnb/ts-migrate
+https://github.com/Surnet/swagger-jsdoc
+
+https://github.com/sudheerj/reactjs-interview-questions
+https://dev.to/aviyel/300-react-interview-questions-4dag
+https://isamatov.com/react-permissions-and-roles/ RBAC
+
+https://github.com/dasniko/keycloak-reactjs-demo
+https://www.geeksforgeeks.org/how-to-dockerize-a-reactjs-app/
+
+
+https://github.com/prabdeb/sample-helm-parent-chart
+
+Notes
+https://notes.arkalim.org/notes/apps/

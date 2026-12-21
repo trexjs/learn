@@ -1,0 +1,19 @@
+on:
+  - pull_request
+name: CI
+jobs:
+  spectralChecks:
+    name: Spectral checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Test this action against an incorrect file.
+        id: expect-failure
+        continue-on-error: true
+        uses: stoplightio/spectral-action@latest
+        with:
+          file_glob: 'src/openapi.json'
+          spectral_ruleset: .spectral.json
+
+      - if: ${{ failure() }}
+        run: exit 1

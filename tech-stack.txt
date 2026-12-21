@@ -1,0 +1,8 @@
+Tech Stack
+(Typescript)
+- Mobile
+- Web
+- Backend
+- Infra
+	-Keycloak instance
+	-Mongodb instance

@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "moduleResolution": "node",
+    "baseUrl": "./dist", // Change this to your build output directory
+    "paths": {
+      "@ikuretechsoft/recanteur-pkg/*": ["./esm/*", "./cjs/*"]
+    },
+    "module": "esnext",
+    "declaration": true,
+    "pretty": true,
+    "skipLibCheck": true,
+    "removeComments": true,
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "lib": ["ESNEXT", "DOM"]
+  },
+  "exclude": ["node_modules", "dist", "templates", "website"]
+}

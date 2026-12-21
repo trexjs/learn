@@ -1,0 +1,8 @@
+# Folders
+/dist
+/playground
+/node_modules
+.github/
+
+# Files
+.npmrc

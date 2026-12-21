@@ -1,0 +1,39 @@
+version: "3.8"
+
+services:
+  # Node app Service
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+    env_file:
+      - ./src/shared/environments/.env.dev
+    ports:
+      - 5000:5000
+    volumes:
+      - ./:/usr/src/app:ro
+      - ./usr/src/app/node_modules
+    command: ["npm", "run", "dev"]
+
+  # MongoDB Service
+  mongodb:
+    image: mongo:6.0.13-jammy
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+
+  # Keycloak Service
+  keycloak:
+    image: bitnami/keycloak:23.0.5
+    container_name: keycloak
+    environment:
+      - KEYCLOAK_USER=admin
+      - KEYCLOAK_PASSWORD=admin
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./keycloak/data:/opt/jboss/keycloak/standalone/data
+      - ./keycloak/themes:/opt/jboss/keycloak/themes
+    restart: always

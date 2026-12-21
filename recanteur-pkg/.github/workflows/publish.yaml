@@ -1,0 +1,27 @@
+name: Node.js Package
+
+on:
+  push:
+      branches:
+        - develop
+        
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code Checkout
+        uses: actions/checkout@v4
+      - name: Setup node project
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18.13.0
+          registry-url: https://npm.pkg.github.com/
+          scope: '@ikuretechsoft'
+      - name: Install package dependencies
+        run: npm install --only=dev
+      - name: Build the project
+        run: npm run build
+      - name: Publish to github packages
+        run: npm publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NODE_AUTH_TOKEN }}

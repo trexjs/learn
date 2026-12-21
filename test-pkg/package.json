@@ -1,0 +1,29 @@
+{
+  "name": "test-pkg",
+  "version": "0.0.2",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "sideEffects": false,
+  "license": "MIT",
+  "files": [
+    "dist/**"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/esm/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    }
+  },
+  "scripts": {
+    "changelog": "auto-changelog -p && git add CHANGELOG.md",
+    "release:minor": "npm version minor -m \"Minor bump version to %s\"",
+    "release:patch": "npm version patch -m \"Patch bump version to %s\""
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.1",
+    "auto-changelog": "^2.4.0",
+    "semantic-release": "^23.0.0"
+  }
+}

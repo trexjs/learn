@@ -1,0 +1,12 @@
+Step 1
+Splash screen with a message "Recanter Media"
+
+Step 2
+By default show login for Subscriber
+Login as Katakhar or Subscriber
+No social logins & otp
+Mobile, password & confirm pass
+username === mobile
+forget pass only UI
+
+Step 3

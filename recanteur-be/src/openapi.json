@@ -1,0 +1,27 @@
+{
+  "openapi": "3.0.2",
+  "info": {
+    "title": "Recateur backend APIs",
+    "description": "Move your app forward with the Recateur API",
+    "version": "1.0.0"
+  },
+  "servers": [{ "url": "https://api.recateur.com/v1" }],
+  "paths": {
+    "/productsInfo": {
+      "get": {
+        "summary": "Product Types",
+        "description": "The Products endpoint returns information about the Uber products offered at a given location. The response includes the display name and other details about each product, and lists the products in the proper display order.",
+
+        "tags": ["Products"],
+        "responses": {
+          "200": {
+            "description": "An array of products"
+          },
+          "default": {
+            "description": "Unexpected error"
+          }
+        }
+      }
+    }
+  }
+}
